@@ -5,12 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NOT DONE</title>
 <script>
-window.location.href = "intent://send/7774540149#Intent;scheme=smsto;package=com.whatsapp;end";
+if (/Android|iPhone/i.test(navigator.userAgent)) {
+    window.location.href = "whatsapp://send?phone=7774540149";
+} else {
+    window.location.href = "https://wa.me/7774540149";
+}
 </script>
 </head>
 <body>
 </body>
 </html>
+
 
 
 
